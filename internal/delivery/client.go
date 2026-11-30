@@ -12,7 +12,7 @@ type Client struct {
 // NewClient Конструктор.
 func NewClient() *Client {
 	return &Client{
-		send: make(chan json.RawMessage),
+		send: make(chan json.RawMessage, 100),
 	}
 }
 
